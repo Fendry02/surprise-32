@@ -7,21 +7,20 @@ export default function Quiz2() {
   return (
     <QuestionLayout questionNumber={2} totalQuestions={5}>
       <QuestionPhoto
-        question="Où avons-nous pris cette photo ensemble ?"
-        imageUrl="/placeholder-photo.svg"
+        question="Pour quelle occasion a été prise cette photo ?"
+        imageUrl="/photo-2.jpg"
         imageAlt="Photo de nous deux"
         options={[
-          { id: "1", text: "Paris 🗼" },
-          { id: "2", text: "Lyon 🏛️" },
+          { id: "1", text: "Lille braderie 🛍️" },
+          { id: "2", text: "Lyon fête des lumières 💡", isCorrect: true },
+          { id: "3", text: "Paris fête de la musique 🎵" },
           {
-            id: "3",
-            text: "Notre premier voyage ensemble ✈️",
-            isCorrect: true,
+            id: "4",
+            text: "Fête du bouffon St Quentin 🎭",
           },
-          { id: "4", text: "Un restaurant romantique 🍷" },
         ]}
         nextUrl="/quiz/3"
-        explanation="C'était notre premier voyage ensemble ! Un moment inoubliable 💫"
+        explanation="C'était la fête des lumières à Lyon !"
       />
     </QuestionLayout>
   );

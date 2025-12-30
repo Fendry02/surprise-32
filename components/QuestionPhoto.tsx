@@ -42,20 +42,26 @@ export const QuestionPhoto = ({
     router.push(nextUrl);
   };
 
+  const selectedOptionData = options.find(
+    (opt) => opt.id === selectedOption
+  );
+  const isAnswerCorrect = selectedOptionData?.isCorrect ?? false;
+
   return (
     <div className="space-y-8">
       <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-8 font-playfair">
         {question}
       </h2>
 
-      <div className="relative w-full h-64 md:h-96 rounded-2xl overflow-hidden shadow-xl mb-8 bg-gradient-to-br from-pink-200 to-purple-200">
+      <div className="relative w-full max-w-4xl mx-auto aspect-video rounded-2xl overflow-hidden shadow-xl mb-8 bg-gradient-to-br from-pink-200 to-purple-200">
         {!imageError ? (
           <Image
             src={imageUrl}
             alt={imageAlt}
             fill
-            className="object-cover"
+            className="object-contain"
             priority
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 80vw, 1200px"
             onError={() => setImageError(true)}
           />
         ) : (
@@ -103,7 +109,11 @@ export const QuestionPhoto = ({
       {showResult && (
         <div className="animate-fade-in mt-6">
           {explanation && (
-            <div className="alert alert-info mb-4">
+            <div
+              className={`alert mb-4 ${
+                isAnswerCorrect ? "alert-success" : "alert-error"
+              }`}
+            >
               <span>{explanation}</span>
             </div>
           )}

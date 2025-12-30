@@ -1,23 +1,28 @@
-'use client'
+"use client";
 
-import { QuestionLayout } from '@/components/QuestionLayout'
-import { QuestionMultipleChoice } from '@/components/QuestionMultipleChoice'
+import { QuestionLayout } from "@/components/QuestionLayout";
+import { QuestionPhoto } from "@/components/QuestionPhoto";
 
 export default function Quiz5() {
   return (
     <QuestionLayout questionNumber={5} totalQuestions={5}>
-      <QuestionMultipleChoice
-        question="Quelle est la chose que j'aime le plus faire avec toi ?"
+      <QuestionPhoto
+        question="Où avons-nous pris cette photo ?"
+        imageUrl="/photo-5.jpg"
+        imageAlt="Photo mémorable"
         options={[
-          { id: '1', text: 'Voyager ensemble ✈️' },
-          { id: '2', text: 'Passer des soirées cocooning 🛋️' },
-          { id: '3', text: 'Rire et partager des moments simples 😄', isCorrect: true },
-          { id: '4', text: 'Essayer de nouveaux restaurants 🍽️' },
+          { id: "1", text: "Saint-Quentin 🎯" },
+          { id: "2", text: "Berson 🌾" },
+          { id: "3", text: "Amiens ⛪" },
+          {
+            id: "4",
+            text: "Gricourt 🎪",
+            isCorrect: true,
+          },
         ]}
         nextUrl="/finale"
-        explanation="Tout simplement être avec toi, rire et partager des moments ensemble. C'est ce qui me rend le plus heureux ! 💖"
+        explanation="C'était à Gricourt !"
       />
     </QuestionLayout>
-  )
+  );
 }
-
