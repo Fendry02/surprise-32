@@ -1,36 +1,102 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Une Petite Surprise pour mes Trente-Deux Ans 💍
 
-## Getting Started
+Un site web interactif et romantique créé avec Next.js, Tailwind CSS et DaisyUI pour célébrer un anniversaire spécial.
 
-First, run the development server:
+## 🎯 Fonctionnalités
+
+- **Page d'introduction animée** : Accueil chaleureux avec animation
+- **Système de quiz interactif** : Questions sur votre histoire avec différents types :
+  - Questions à choix multiples
+  - Questions avec photos à deviner
+- **Page finale** : Révélation de la surprise avec une belle animation
+- **Design responsive** : Fonctionne parfaitement sur mobile, tablette et desktop
+- **Animations fluides** : Transitions et effets visuels soignés
+
+## 🚀 Démarrage
+
+### Installation
+
+```bash
+npm install
+```
+
+### Développement
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build pour production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 📝 Personnalisation
 
-To learn more about Next.js, take a look at the following resources:
+### Modifier les questions
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Les questions sont définies dans les fichiers suivants :
+- `app/quiz/1/page.tsx` - Question 1
+- `app/quiz/2/page.tsx` - Question 2 (avec photo)
+- `app/quiz/3/page.tsx` - Question 3
+- `app/quiz/4/page.tsx` - Question 4 (avec photo)
+- `app/quiz/5/page.tsx` - Question 5
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Ajouter des photos
 
-## Deploy on Vercel
+1. Placez vos photos dans le dossier `public/`
+2. Modifiez les URLs dans les composants `QuestionPhoto` (ex: `/quiz/2/page.tsx`)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Personnaliser le thème
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Le thème DaisyUI est configuré dans `tailwind.config.ts`. Vous pouvez modifier les couleurs dans la section `daisyui.themes`.
+
+## 🌐 Déploiement sur Vercel
+
+1. Connectez votre repository GitHub à Vercel
+2. Configurez le domaine : `unepetitesurprisepourmestrentedeuxans.fr`
+3. Vercel détectera automatiquement Next.js et déploiera le site
+
+### Configuration du domaine
+
+Dans les paramètres de votre projet Vercel :
+- Ajoutez le domaine `unepetitesurprisepourmestrentedeuxans.fr`
+- Suivez les instructions pour configurer les DNS
+
+## 💡 Idées supplémentaires
+
+Voici quelques idées pour enrichir le site :
+
+1. **Questions chronologiques** : Organiser les questions par ordre chronologique de votre relation
+2. **Question vidéo** : Ajouter une vidéo personnalisée avec une question
+3. **Question audio** : Faire deviner une chanson ou un son
+4. **Question mémoire** : "Quel était le premier cadeau que je t'ai offert ?"
+5. **Question préférences** : "Quel est mon dessert préféré ?"
+6. **Question date** : "Quelle est la date de notre premier rendez-vous ?"
+7. **Question lieu** : "Où avons-nous eu notre premier baiser ?"
+8. **Compteur de bonnes réponses** : Afficher le score à la fin
+9. **Carte interactive** : Afficher une carte avec les lieux de vos souvenirs
+10. **Galerie photo** : Créer une galerie avec toutes vos photos ensemble
+
+## 🎨 Technologies utilisées
+
+- **Next.js 16** : Framework React
+- **Tailwind CSS 3** : Framework CSS utility-first
+- **DaisyUI** : Composants UI basés sur Tailwind
+- **TypeScript** : Typage statique
+- **React 19** : Bibliothèque UI
+
+## 📱 Responsive
+
+Le site est entièrement responsive et s'adapte à tous les écrans :
+- Mobile (< 640px)
+- Tablette (640px - 1024px)
+- Desktop (> 1024px)
+
+## 💝 Bonne chance pour ta surprise !
+
+N'hésite pas à personnaliser les questions et les photos pour rendre cette surprise unique et mémorable.
